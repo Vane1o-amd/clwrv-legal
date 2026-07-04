@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — clwrv-dm-bridge</title>
+<style>
+:root{--bg:#0f1115;--fg:#e6e8ee;--muted:#9aa0ac;--accent:#7aa2f7;--card:#181b22;--border:#2a2e38}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:2rem 1rem}
+.wrap{max-width:760px;margin:0 auto}
+h1{font-size:1.5rem;margin:0 0 .25rem}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 2rem}
+h2{font-size:1.15rem;margin:1.75rem 0 .5rem;color:var(--accent)}
+p,li{color:var(--fg);margin:.5rem 0}
+ul{padding-left:1.25rem}
+a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid var(--border);padding:.5rem .75rem;text-align:left;vertical-align:top}
+th{background:var(--card)}
+strong{color:#fff}
+.back{display:inline-block;margin-bottom:1.5rem;color:var(--muted);text-decoration:none;font-size:.9rem}
+footer{color:var(--muted);font-size:.85rem;margin-top:2rem;border-top:1px solid var(--border);padding-top:1rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">&larr; Legal home</a>
+<h1>Privacy Policy</h1>
+<div class="meta">
+<p><strong>Last updated:</strong> 2026-07-04 &middot; <strong>Effective date:</strong> 2026-07-04</p>
+<p><strong>Data controller:</strong> Maya Lin (operating the Instagram account @clwrv.xoxo) &middot; <strong>Contact:</strong> lavaroya93@gmail.com</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>This Privacy Policy applies to the Meta app "clwrv-dm-bridge" (App ID 2485337465260531), which uses the official Instagram Messaging API to manage direct messages sent to the Instagram professional account @clwrv.xoxo ("the Account").</p>
+<p>The data controller responsible for your personal data under the EU General Data Protection Regulation (GDPR) is the Account holder, Maya Lin.</p>
+
+<h2>2. What data we process</h2>
+<p>When you send a direct message to @clwrv.xoxo on Instagram, the app processes the following personal data:</p>
+<ul>
+<li><strong>Instagram sender ID</strong> — the numeric identifier Meta assigns to your Instagram account</li>
+<li><strong>Message text</strong> — the content of the direct messages you send</li>
+<li><strong>Message timestamp</strong> — when the message was sent</li>
+<li><strong>Recipient Instagram account ID</strong> — the identifier of @clwrv.xoxo</li>
+<li><strong>Message metadata</strong> — message ID (mid) assigned by Meta</li>
+</ul>
+<p>The app <strong>does not</strong> access or process your Instagram profile information, feed posts, stories, followers, or any data beyond the direct messages you actively send to the Account.</p>
+
+<h2>3. Purpose and legal basis</h2>
+<table>
+<thead><tr><th>Purpose</th><th>Legal basis (GDPR)</th></tr></thead>
+<tbody>
+<tr><td>Generating automated replies to your direct messages</td><td>Article 6(1)(b) — performance of a communication you initiated</td></tr>
+<tr><td>Operating and maintaining the messaging service</td><td>Article 6(1)(f) — legitimate interest in managing account correspondence</td></tr>
+</tbody>
+</table>
+
+<h2>4. Automated decision-making and reply generation</h2>
+<p>Replies to your direct messages are <strong>generated automatically</strong> using a language model running on infrastructure controlled by the data controller (a self-hosted Ollama instance). No third-party processor receives your message content. The reply text is generated based on the content of your message and sent back to your Instagram account as a direct message.</p>
+<p>Per Meta's Platform Terms and Instagram Messaging policies, we disclose that you are interacting with an automated messaging system when you message @clwrv.xoxo.</p>
+
+<h2>5. Data retention</h2>
+<ul>
+<li><strong>Incoming message content:</strong> retained for a maximum of 30 days after processing, then automatically deleted</li>
+<li><strong>Reply content:</strong> retained for a maximum of 30 days, then automatically deleted</li>
+<li><strong>Operational logs (timestamps, sender IDs):</strong> retained for a maximum of 90 days for service reliability and abuse prevention, then automatically deleted</li>
+</ul>
+<p>You may request earlier deletion at any time (see Section 7).</p>
+
+<h2>6. Data sharing</h2>
+<p>We do <strong>not</strong> sell, rent, or share your personal data with any third party. Your message content is not sent to any external AI provider — reply generation runs entirely on infrastructure controlled by the data controller.</p>
+<p>The only recipients of your data are:</p>
+<ul>
+<li><strong>Meta Platforms, Inc.</strong> — as the provider of the Instagram Messaging API through which messages are received and replies are sent (Meta processes data under its own policies as data controller for the Instagram platform)</li>
+<li><strong>The data controller's hosting provider</strong> — for the server infrastructure that runs the messaging bridge and self-hosted language model</li>
+</ul>
+
+<h2>7. Your rights under GDPR</h2>
+<p>You have the right to:</p>
+<ul>
+<li><strong>Access</strong> — request a copy of the personal data we hold about you</li>
+<li><strong>Rectification</strong> — request correction of inaccurate personal data</li>
+<li><strong>Erasure</strong> — request deletion of your personal data ("right to be forgotten")</li>
+<li><strong>Restriction</strong> — request that we limit processing of your data</li>
+<li><strong>Data portability</strong> — receive your data in a structured, machine-readable format</li>
+<li><strong>Objection</strong> — object to processing based on legitimate interests</li>
+<li><strong>Withdraw consent</strong> — where processing is based on consent</li>
+</ul>
+<p>To exercise any of these rights, email lavaroya93@gmail.com with the subject "Data Request". We respond within 30 days.</p>
+
+<h2>8. International transfers</h2>
+<p>The data controller's hosting infrastructure is located in the European Economic Area. Meta Platforms, Inc. processes data in the United States under the EU-US Data Privacy Framework. No other international transfers occur.</p>
+
+<h2>9. Security</h2>
+<p>Message content is transmitted over HTTPS. Access to the messaging bridge infrastructure is restricted by authentication. The self-hosted language model runs on infrastructure controlled by the data controller and is not exposed to the public internet.</p>
+
+<h2>10. Children's privacy</h2>
+<p>The service is not directed at individuals under 16. We do not knowingly process personal data of children under 16. If you believe we have processed data of a child under 16, contact lavaroya93@gmail.com and we will delete it.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>We may update this Privacy Policy. We will update the "Last updated" date above and, for material changes, notify users via the Instagram account bio. Continued use of the messaging service after changes constitutes acceptance.</p>
+
+<h2>12. Contact</h2>
+<p>For any questions about this Privacy Policy or your personal data, contact:<br><strong>Maya Lin — lavaroya93@gmail.com</strong></p>
+
+<footer><p>App ID 2485337465260531 &middot; @clwrv.xoxo &middot; <a href="index.html">Legal home</a></p></footer>
+</div>
+</body>
+</html>
